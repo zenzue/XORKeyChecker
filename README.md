@@ -76,16 +76,6 @@ FLAG=PDF_MULTI_LAYER_VM_C2_2025
 
 ---
 
-## **Script (xorkeychecker.py)**
-
-````markdown
-```python
-<your full script here – exactly as provided>
-```
-````
-
----
-
 ## **How It Works**
 
 ### **1. XOR Key Derivation**
