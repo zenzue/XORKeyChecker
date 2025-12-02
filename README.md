@@ -7,7 +7,7 @@ Version: **2025**
 
 ---
 
-## ** Overview**
+## **Overview**
 
 `XORKeyChecker` is a lightweight but powerful script designed to **recover XOR encryption keys** from ciphertext when:
 
@@ -19,7 +19,7 @@ Originally built for advanced **CTF challenges**, **malware config extraction**,
 
 ---
 
-## ** Features**
+## **Features**
 
 * **Partial Known-Plaintext Attack**
 
@@ -37,7 +37,7 @@ Originally built for advanced **CTF challenges**, **malware config extraction**,
 
 ---
 
-## ** Example Usage**
+## **Example Usage**
 
 ### **Basic Use**
 
@@ -76,7 +76,7 @@ FLAG=PDF_MULTI_LAYER_VM_C2_2025
 
 ---
 
-## ** Script (xorkeychecker.py)**
+## **Script (xorkeychecker.py)**
 
 ````markdown
 ```python
@@ -86,7 +86,7 @@ FLAG=PDF_MULTI_LAYER_VM_C2_2025
 
 ---
 
-## ** How It Works**
+## **How It Works**
 
 ### **1. XOR Key Derivation**
 
@@ -115,7 +115,7 @@ This allows the tool to **auto-detect the best candidate** even when the keyword
 
 ---
 
-## ** Ideal Use Cases**
+## **Ideal Use Cases**
 
 ✔ XOR-based malware config extraction
 ✔ Embedded payload decoding (PDF, DOCM, PE)
@@ -125,7 +125,7 @@ This allows the tool to **auto-detect the best candidate** even when the keyword
 
 ---
 
-## ** Project Structure**
+## **Project Structure**
 
 ```
 XORKeyChecker/
@@ -136,7 +136,7 @@ XORKeyChecker/
 
 ---
 
-## ** Author**
+## **Author**
 
 **Aung Myat Thu (w01f)**
 Cybersecurity • Malware Analysis • CTF Builder
